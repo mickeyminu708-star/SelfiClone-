@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_feed_clone"
+            android:title="Feed Clone"
+            android:icon="@android:drawable/ic_menu_edit" />
+
+        <item
+            android:id="@+id/nav_driving"
+            android:title="Driving Mode"
+            android:icon="@android:drawable/ic_menu_directions" />
+
+        <item
+            android:id="@+id/nav_settings"
+            android:title="Settings"
+            android:icon="@android:drawable/ic_menu_preferences" />
+    </group>
+
+</menu>
