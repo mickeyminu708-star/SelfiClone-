@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SelfiClone" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#E8B4A0</item>
+        <item name="colorPrimaryVariant">#D4A08C</item>
+        <item name="colorOnPrimary">#0D1B2A</item>
+        <item name="colorSecondary">#F5D0C5</item>
+        <item name="colorOnSecondary">#0D1B2A</item>
+        <item name="android:statusBarColor">#0D1B2A</item>
+        <item name="android:navigationBarColor">#0D1B2A</item>
+        <item name="android:windowBackground">#0D1B2A</item>
+    </style>
+</resources>
